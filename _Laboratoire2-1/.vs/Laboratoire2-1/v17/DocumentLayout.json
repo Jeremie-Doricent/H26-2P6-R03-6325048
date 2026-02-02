@@ -1,12 +1,88 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\6325048\\Desktop\\H26-2P6-R03-6325048\\_Laboratoire2-1\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60F28994-535B-4163-A422-5BBDFB5424DB}|AppMultiThermostat\\AppMultiThermostat.csproj|c:\\users\\6325048\\desktop\\h26-2p6-r03-6325048\\_laboratoire2-1\\appmultithermostat\\parcometre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60F28994-535B-4163-A422-5BBDFB5424DB}|AppMultiThermostat\\AppMultiThermostat.csproj|solutionrelative:appmultithermostat\\parcometre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544DC6DD-D742-4619-BE27-9C22A07A32A0}|AppMontre\\AppMontre.csproj|c:\\users\\6325048\\desktop\\h26-2p6-r03-6325048\\_laboratoire2-1\\appmontre\\montre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544DC6DD-D742-4619-BE27-9C22A07A32A0}|AppMontre\\AppMontre.csproj|solutionrelative:appmontre\\montre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{544DC6DD-D742-4619-BE27-9C22A07A32A0}|AppMontre\\AppMontre.csproj|c:\\users\\6325048\\desktop\\h26-2p6-r03-6325048\\_laboratoire2-1\\appmontre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{544DC6DD-D742-4619-BE27-9C22A07A32A0}|AppMontre\\AppMontre.csproj|solutionrelative:appmontre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46186B4-3902-40EE-B397-C689006DE6E7}|AppCompteurHydro\\AppCompteurHydro.csproj|c:\\users\\6325048\\desktop\\h26-2p6-r03-6325048\\_laboratoire2-1\\appcompteurhydro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46186B4-3902-40EE-B397-C689006DE6E7}|AppCompteurHydro\\AppCompteurHydro.csproj|solutionrelative:appcompteurhydro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Parcometre.cs",
+              "DocumentMoniker": "C:\\Users\\6325048\\Desktop\\H26-2P6-R03-6325048\\_Laboratoire2-1\\AppMultiThermostat\\Parcometre.cs",
+              "RelativeDocumentMoniker": "AppMultiThermostat\\Parcometre.cs",
+              "ToolTip": "C:\\Users\\6325048\\Desktop\\H26-2P6-R03-6325048\\_Laboratoire2-1\\AppMultiThermostat\\Parcometre.cs",
+              "RelativeToolTip": "AppMultiThermostat\\Parcometre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T19:42:20.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6325048\\Desktop\\H26-2P6-R03-6325048\\_Laboratoire2-1\\AppMontre\\Program.cs",
+              "RelativeDocumentMoniker": "AppMontre\\Program.cs",
+              "ToolTip": "C:\\Users\\6325048\\Desktop\\H26-2P6-R03-6325048\\_Laboratoire2-1\\AppMontre\\Program.cs",
+              "RelativeToolTip": "AppMontre\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T18:59:06.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Montre.cs",
+              "DocumentMoniker": "C:\\Users\\6325048\\Desktop\\H26-2P6-R03-6325048\\_Laboratoire2-1\\AppMontre\\Montre.cs",
+              "RelativeDocumentMoniker": "AppMontre\\Montre.cs",
+              "ToolTip": "C:\\Users\\6325048\\Desktop\\H26-2P6-R03-6325048\\_Laboratoire2-1\\AppMontre\\Montre.cs",
+              "RelativeToolTip": "AppMontre\\Montre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T18:59:42.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6325048\\Desktop\\H26-2P6-R03-6325048\\_Laboratoire2-1\\AppCompteurHydro\\Program.cs",
+              "RelativeDocumentMoniker": "AppCompteurHydro\\Program.cs",
+              "ToolTip": "C:\\Users\\6325048\\Desktop\\H26-2P6-R03-6325048\\_Laboratoire2-1\\AppCompteurHydro\\Program.cs",
+              "RelativeToolTip": "AppCompteurHydro\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T18:25:46.41Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
