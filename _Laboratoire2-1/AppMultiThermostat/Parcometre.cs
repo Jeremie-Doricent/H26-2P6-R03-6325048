@@ -17,6 +17,6 @@ namespace AppMultiThermostat
         {
             get { return m_montantTotal; }
         }
-
+        
     }
 }

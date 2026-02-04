@@ -5,3 +5,4 @@ C:\Users\6325048\Desktop\H26-2P6-R03-6325048\_Laboratoire2-1\AppThermostat\obj\D
 C:\Users\6325048\Desktop\H26-2P6-R03-6325048\_Laboratoire2-1\AppThermostat\obj\Debug\AppThermostat.csproj.CoreCompileInputs.cache
 C:\Users\6325048\Desktop\H26-2P6-R03-6325048\_Laboratoire2-1\AppThermostat\obj\Debug\AppThermostat.exe
 C:\Users\6325048\Desktop\H26-2P6-R03-6325048\_Laboratoire2-1\AppThermostat\obj\Debug\AppThermostat.pdb
+C:\Users\6325048\Desktop\H26-2P6-R03-6325048\_Laboratoire2-1\AppThermostat\obj\Debug\AppThermostat.exe.config

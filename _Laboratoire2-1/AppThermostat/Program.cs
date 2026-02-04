@@ -13,7 +13,24 @@ namespace AppThermostat
     {
         static void Main(string[] args)
         {
+            thermostat m_thermostat = new thermostat();
+            Console.WriteLine(m_thermostat.Temperature);
+            string chose = Console.ReadLine();
+            string valeur = "";
 
+            switch (chose) {
+                case "1": m_thermostat.augmenterTemperature();
+                    Console.WriteLine(m_thermostat.Temperature);
+                    break;
+
+                case "2": m_thermostat.DiminuerTemperature();
+                    break;
+                case "3": Console.WriteLine(thermostat.Max_temperature);break;
+                    case "4": Console.WriteLine(thermostat.Min_temperature);break;
+
+                
+            
+            }
         }
     }
 }
